@@ -6,7 +6,7 @@ Track books, movies & TV, games, and places — with planned dates, completion d
 
 ## Live site
 
-https://YOUR_USERNAME.github.io/life-todo/  
+https://taufiqahmed.github.io/life-todo/  
 *(update this after enabling GitHub Pages)*
 
 ---

@@ -1,9 +1,10 @@
 - title: "The Witcher 3: Wild Hunt"
   platform: PC
   genre: crpg
-  status: planned
+  status: completed
   planned_date: 2026-05-01
-  notes: "Game of the decade apparently. "
+  completed_date: 2026-08-01
+  review: "Enjoyed the DLC more than the base game."
   tags: [rpg, open-world, story-rich]
 
 - title: "Disco Elysium"
@@ -18,7 +19,7 @@
   platform: PC
   genre: action-rpg
   status: planned
-  planned_date: 2026-12-01
+  planned_date: 2027-05-01
   notes: "I played the original Diablo 2 back in the day and loved it. Looking forward to revisiting this classic with updated graphics and quality of life improvements."
   tags: [action, rpg, classic, nostalgia]
 
@@ -26,7 +27,7 @@
   platform: PC
   genre: racing
   status: planned
-  planned_date: 2026-09-01
+  planned_date: 2027-02-01
   notes: "One of the best racing games of all time. I have fond memories of playing this game with friends and I'm excited to experience it again."
   tags: [racing, classic, nostalgia]
 
@@ -34,7 +35,7 @@
   platform: PC
   genre: action-adventure
   status: planned
-  planned_date: 2027-05-01
+  planned_date: 2027-09-01
   notes: "A masterpiece of storytelling and open-world design. I've heard so many great things about this game and I can't wait to dive into the world of the Wild West."
   tags: [action, adventure, open-world, story-rich]
 
@@ -53,3 +54,43 @@
   planned_date: 2027-09-01
   notes: "Looking forward to play this classic with updated graphics and quality of life improvements."
   tags: [action, adventure, open-world, story-rich]
+
+- title: "Hollow Knight"
+  platform: PC
+  genre: metroidvania
+  status: planned
+  planned_date: 2027-02-01
+  notes: "Started playing; planning to finish by February 2027 at best."
+  tags: [metroidvania, indie, 2d]
+
+- title: "GTA Vice City Definitive Edition"
+  platform: PC
+  genre: action-adventure
+  status: planned
+  planned_date: 2027-02-01
+  notes: "Want to play this classic with updated graphics and quality of life improvements."
+  tags: [action, adventure, open-world, classic]
+
+- title: "Tron 2.0 Killer App"
+  platform: PC
+  genre: fps
+  status: planned
+  planned_date: 2027-02-01
+  notes: "Want to play this."
+  tags: [fps, sci-fi, classic]
+
+- title: "DeathSpank"
+  platform: PC
+  genre: action-rpg
+  status: planned
+  planned_date: 2027-02-01
+  notes: "A hillarious classic. Replaying on my emulator"
+  tags: [action, rpg, comedy]
+
+- title: "The Dark Eye: Chains of Satinav"
+  platform: PC
+  genre: adventure
+  status: planned
+  planned_date: 2027-01-01
+  notes: "Classic point-and-click adventure game. Want to play this."
+  tags: [adventure, point-and-click]
